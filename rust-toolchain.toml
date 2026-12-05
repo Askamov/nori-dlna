@@ -1,0 +1,4 @@
+# The compiler nori's own plugins are built with (norifm/nori-plugins).
+[toolchain]
+channel = "1.97.1"
+targets = ["wasm32-wasip2"]

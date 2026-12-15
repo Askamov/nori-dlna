@@ -1,6 +1,6 @@
 [package]
 name = "nori-dlna"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2021"
 authors = ["Askamov"]
 license = "AGPL-3.0-or-later"
@@ -12,7 +12,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 # nori's SDK (norifm/nori, crates/plugin-sdk), at the release the plugin is built for.
-nori-plugin-sdk = { git = "https://github.com/norifm/nori", tag = "v1.3.0" }
+nori-plugin-sdk = { git = "https://github.com/norifm/nori", tag = "v1.3.5" }
 
 [profile.release]
 opt-level = 3

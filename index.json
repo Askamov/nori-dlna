@@ -28,6 +28,15 @@
    "category": "device",
    "versions": [
     {
+     "version": "0.1.5",
+     "api": 10,
+     "released": "2026-12-15",
+     "url": "dist/nori-dlna-0.1.5.noriplugin",
+     "sha256": "4fab604fee90e67e2b5c079e83e64b05b0d0e4746f3bbd4c6c9dc4c7444b16bc",
+     "key": "86ba7535d733f75f1eb343975bc7ecc505b888ca01d444933b59592f2211edb6",
+     "signature": "60098cb997d091ccfe2ec6ea9b825a0ee27f1a36809db3a046d7d526ae6a219df43a2c655190140db17a4860827a4078bb0d2dcb53da2cde5bbfd8a29067a204"
+    },
+    {
      "version": "0.1.4",
      "api": 7,
      "released": "2026-12-05",
